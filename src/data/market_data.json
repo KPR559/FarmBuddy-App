@@ -1,0 +1,5 @@
+[
+  {"crop": "Wheat", "current_price": 2150, "currency": "INR/quintal", "price_change": "+50", "trend": "upward", "market": "Ludhiana Mandi"},
+  {"crop": "Rice", "current_price": 3200, "currency": "INR/quintal", "price_change": "-80", "trend": "downward", "market": "Amritsar Mandi"},
+  {"crop": "Maize", "current_price": 1850, "currency": "INR/quintal", "price_change": "+25", "trend": "upward", "market": "Jalandhar Mandi"}
+]

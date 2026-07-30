@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "FarmBuddy",
+    "slug": "farmbuddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.farmbuddy",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.farmbuddy",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9b66bb95-290e-4815-8bf6-77324923e5bd"
+      },
+      "geminiApiKey": ""
+    }
+  }
+}

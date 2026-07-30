@@ -1,0 +1,5 @@
+{
+  "greetings": ["Hello! How can I help you with farming?", "Namaste! Ask me anything about farming."],
+  "pest_control": {"general": "For pest control, use neem oil and maintain field hygiene."},
+  "weather_advice": {"general": "Weather looks good for farming activities."}
+}

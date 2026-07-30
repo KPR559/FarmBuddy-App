@@ -1,0 +1,3 @@
+[
+  {"temperature_min": 22, "temperature_max": 34, "weather_condition": "Partly Cloudy", "humidity": 65, "rainfall": 0.2, "wind_speed": 12, "alert": "No weather alerts"}
+]

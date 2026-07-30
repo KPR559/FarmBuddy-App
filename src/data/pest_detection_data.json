@@ -1,0 +1,5 @@
+[
+  {"pest_name": "Aphids", "severity": "Medium", "confidence": 92, "treatment": "Apply neem oil spray", "prevention": "Introduce ladybugs"},
+  {"pest_name": "Fall Armyworm", "severity": "High", "confidence": 88, "treatment": "Use Bt spray", "prevention": "Use pheromone traps"},
+  {"pest_name": "Leaf Miner", "severity": "Low", "confidence": 85, "treatment": "Remove affected leaves", "prevention": "Use yellow sticky traps"}
+]

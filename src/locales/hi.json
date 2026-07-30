@@ -1,0 +1,22 @@
+{
+  "welcome": "स्वागत वापसी!",
+  "greeting": "नमस्ते किसान!",
+  "smart_crop_advisory": "स्मार्ट फसल सलाहकार",
+  "voice_assistant": "आवाज सहायक",
+  "ai_farming_assistant": "आपका AI-संचालित कृषि सहायक आपको स्मार्ट निर्णय लेने में मदद करने के लिए तैयार है",
+  "total_farm_area": "कुल खेत क्षेत्र",
+  "smart_farming_tools": "स्मार्ट खेती उपकरण",
+  "pest_detection": "कीट पहचान",
+  "pest_detection_desc": "AI-संचालित फसल रोग पहचान",
+  "soil_health": "मिट्टी स्वास्थ्य",
+  "soil_health_desc": "मिट्टी विश्लेषण और सुझाव",
+  "market_prices": "बाजार भाव",
+  "market_prices_desc": "वास्तविक समय मंडी भाव",
+  "gov_schemes": "सरकारी योजनाएं",
+  "gov_schemes_desc": "कृषि योजनाएं और सब्सिडी",
+  "open_tool": "उपकरण खोलें",
+  "home": "होम",
+  "crops": "फसलें",
+  "market": "बाजार",
+  "community": "समुदाय"
+}
