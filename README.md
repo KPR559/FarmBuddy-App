@@ -1,6 +1,8 @@
-# KrishiMitra - Your Smart Farming Assistant
+# FarmBuddy - Your Smart Farming Assistant
 
-KrishiMitra is a comprehensive mobile application designed to assist farmers with modern farming techniques, real-time weather data, market prices, crop management, and community support.
+**Live:** [farm-buddy-app.vercel.app](http://farm-buddy-app.vercel.app/)
+
+FarmBuddy is a comprehensive mobile application designed to assist farmers with modern farming techniques, real-time weather data, market prices, crop management, and community support.
 
 ## 🌱 Features
 
@@ -33,8 +35,8 @@ Before running this project, make sure you have:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/krishimitra.git
-   cd krishimitra
+   git clone https://github.com/KPR559/FarmBuddy-App.git
+   cd FarmBuddy-App
    ```
 
 2. **Install dependencies**
@@ -135,7 +137,7 @@ npm run test:watch
 ## 📁 Project Structure
 
 ```
-KrishiMitra/
+FarmBuddy/
 ├── .expo/                 # Expo configuration files
 ├── assets/                # Images, icons, and static assets
 ├── src/                   # Source code
@@ -236,7 +238,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Support
 
-For support, email support@krishimitra.com or join our Slack channel.
+For support, open an issue on GitHub.
 
 ## 🙏 Acknowledgments
 
